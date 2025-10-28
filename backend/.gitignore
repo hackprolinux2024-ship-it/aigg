@@ -1,0 +1,33 @@
+# Configuration de Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+media/
+
+# Environnement virtuel
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration
+.env
+.env.local
+.env.*.local
+
+# Dossiers de modèles et données
+models/
+datasets/
+uploads/

@@ -1,0 +1,8 @@
+{
+  "name": "Suite IA Gemini",
+  "description": "Une application web tout-en-un exploitant l'API Gemini pour des tâches avancées de texte, de parole et de vision, y compris la traduction, le résumé, la synthèse vocale, la reconnaissance vocale, la reconnaissance d'objets et la détection de visages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
